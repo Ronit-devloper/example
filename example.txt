@@ -10,6 +10,7 @@ It demonstrates basic project structure and version control.
 - HTML
 - CSS
 - JavaScript
+- python
 - Git & GitHub
 
 ---
